@@ -1,0 +1,44 @@
+* {
+    /* margin: 0px;
+    padding: 0px; */
+    box-sizing: border-box;
+}
+
+
+.ul-nao-ordenada {
+    color: rgb(15, 15, 15);
+    background-color: aqua;
+    align-items: center;
+    display: flex;
+}
+
+.ul-ordenadas {
+    color: aliceblue;
+    background-color: rgb(255, 120, 9);
+    align-items: center;
+    display: flex;
+}
+
+ul,
+ol {
+
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+}
+
+
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 0,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24
+}
+
+.container{
+    display: flex;
+    padding-left: 500px;
+    padding-top: 80px;
+
+}
